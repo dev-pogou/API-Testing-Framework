@@ -1,0 +1,10 @@
+
+{
+  "name": "scot",
+  "phone": "11223344",
+  "location": "India",
+  "courses": [
+    "C",
+    "C++"
+  ]
+}
