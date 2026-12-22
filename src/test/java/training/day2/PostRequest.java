@@ -1,4 +1,4 @@
-package day2;
+package training.day2;
 
 /*
 creating POST request payloads in multiple ways-->
@@ -20,7 +20,6 @@ import java.io.FileReader;
 import java.util.HashMap;
 
 import static io.restassured.RestAssured.*;
-import static io.restassured.matcher.RestAssuredMatchers.*;
 import static org.hamcrest.Matchers.*;
 
 public class PostRequest {

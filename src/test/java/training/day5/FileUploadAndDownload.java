@@ -1,4 +1,4 @@
-package day5;
+package training.day5;
 
 import org.testng.annotations.Test;
 

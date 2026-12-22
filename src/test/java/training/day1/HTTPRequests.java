@@ -1,4 +1,4 @@
-package day1;
+package training.day1;
 
 /*
 gerkin language is used in rest assured - by default these BDD style is available in rest assured

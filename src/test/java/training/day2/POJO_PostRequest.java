@@ -1,4 +1,4 @@
-package day2;
+package training.day2;
 
 public class POJO_PostRequest {
     String name;

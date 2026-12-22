@@ -1,4 +1,4 @@
-package day3;
+package training.day3;
 
 import io.restassured.http.Header;
 import io.restassured.http.Headers;
