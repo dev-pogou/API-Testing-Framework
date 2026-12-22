@@ -1,0 +1,49 @@
+
+pipeline {
+    agent any
+
+    tools {
+        jdk 'JDK21'
+        maven 'Maven3'
+    }
+
+    stages {
+
+        stage('Checkout Code') {
+            steps {
+                echo 'Getting API automation framework from GitHub'
+                checkout scm
+            }
+        }
+
+        stage('Build') {
+            steps {
+                bat 'mvn clean compile'
+            }
+        }
+
+        stage('Execute API Tests') {
+            steps {
+                bat 'mvn test'
+            }
+        }
+    }
+
+    post {
+        always {
+            junit testResults: 'target/surefire-reports/*.xml',
+                  allowEmptyResults: true
+
+            archiveArtifacts artifacts: 'reports/**/*.html,logs/**/*.log',
+                             allowEmptyArchive: true
+        }
+
+        success {
+            echo 'API automation tests completed successfully!'
+        }
+
+        failure {
+            echo 'API automation tests failed. Check the console output.'
+        }
+    }
+}
